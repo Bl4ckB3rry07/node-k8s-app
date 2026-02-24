@@ -5,8 +5,8 @@ pipeline {
 
         stage('Checkout from GitHub') {
             steps {
-                git branch: 'master',
-                    url: 'hhttps://github.com/Bl4ckB3rry07/node-k8s-app.git'
+                git branch: 'main',
+                    url: 'https://github.com/Bl4ckB3rry07/node-k8s-app.git'
             }
         }
 
